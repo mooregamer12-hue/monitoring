@@ -1,0 +1,16 @@
+{
+  "total": 390,
+  "TP": 150,
+  "TN": 240,
+  "FP": 0,
+  "FN": 0,
+  "sensitivity_pct": 100,
+  "specificity_pct": 100,
+  "precision_pct": 100,
+  "accuracy_pct": 100,
+  "f1_score": 1,
+  "displayed_true_positives": 150,
+  "mean_alert_display_ms": 2.2773333382606507,
+  "p95_alert_display_ms": 2,
+  "max_alert_display_ms": 163.79999995231628
+}
