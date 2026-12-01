@@ -1,0 +1,27 @@
+{
+  "name": "monitoring",
+  "version": "1.0.0",
+  "description": "**Research and software project | Central Asian University**  \r **Student:** Alisher Babadjanov (230271)  \r **Course:** Scientific Research and Communication (4-SRC-10-804)",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mooregamer12-hue/monitoring.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mooregamer12-hue/monitoring/issues"
+  },
+  "homepage": "https://github.com/mooregamer12-hue/monitoring#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
