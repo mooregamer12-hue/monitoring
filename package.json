@@ -1,20 +1,27 @@
 {
   "name": "monitoring",
   "version": "1.0.0",
-  "description": "**Research and software project | Central Asian University**  \r **Student:** Alisher Babadjanov (230271)  \r **Course:** Scientific Research and Communication (4-SRC-10-804)",
-  "main": "index.js",
+  "description": "IoT-enabled patient monitoring and alert system research prototype",
   "directories": {
     "doc": "docs"
   },
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:report": "playwright test --reporter=html",
+    "benchmark:stress": "node benchmarks/stress-test.js && node benchmarks/analyze-results.js",
+    "benchmark:extended": "node benchmarks/stress-extended.js && node benchmarks/analyze-extended.js",
+    "benchmark:boundary": "node benchmarks/stress-boundary.js && node benchmarks/analyze-boundary.js",
+    "benchmark:alerts": "node benchmarks/alert-test.js",
+    "benchmark:baseline": "node benchmarks/baseline-test.js && node benchmarks/analyze-baseline.js",
+    "benchmark:recovery": "node benchmarks/recovery-test.js",
+    "benchmark": "npm run benchmark:stress && npm run benchmark:extended && npm run benchmark:boundary && npm run benchmark:alerts && npm run benchmark:baseline && npm run benchmark:recovery"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mooregamer12-hue/monitoring.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Alisher Babadjanov (230271)",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
@@ -23,5 +30,6 @@
   "homepage": "https://github.com/mooregamer12-hue/monitoring#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.1"
-  }
+  },
+  "private": true
 }
