@@ -173,6 +173,9 @@ below, at and above configured threshold boundaries.
 
     monitoring/
     |-- index.html
+    |-- src/
+    |   |-- styles.css
+    |   |-- app.js
     |-- README.md
     |-- package.json
     |-- package-lock.json
@@ -181,6 +184,7 @@ below, at and above configured threshold boundaries.
     |-- results/
     |-- docs/
 
+- src/: Application logic and stylesheet.
 - tests/: Automated functional and reliability tests.
 - benchmarks/: Reproducible experimental scripts.
 - results/: Raw CSV telemetry and statistical summaries.
@@ -217,3 +221,4 @@ No real patient data were used in the evaluation.
 
 Alisher Babadjanov (230271)
 Central Asian University
+
