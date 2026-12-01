@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "Before stress",
+    "patients": 20,
+    "runs": 30,
+    "accepted": 600,
+    "mean_ms": 4.797,
+    "sd_ms": 4.851,
+    "p95_ms": 6.5,
+    "errors": 0
+  },
+  {
+    "stage": "High load",
+    "patients": 5000,
+    "runs": 30,
+    "accepted": 150000,
+    "mean_ms": 493.78,
+    "sd_ms": 106.154,
+    "p95_ms": 680,
+    "errors": 0
+  },
+  {
+    "stage": "After stress",
+    "patients": 20,
+    "runs": 30,
+    "accepted": 600,
+    "mean_ms": 3.613,
+    "sd_ms": 0.818,
+    "p95_ms": 5.5,
+    "errors": 0
+  }
+]
